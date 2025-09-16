@@ -1,0 +1,10 @@
+[
+    {
+        "title": "python",
+        "duration": "2"
+    },
+    {
+        "title": "ML",
+        "duration": "28"
+    }
+]
